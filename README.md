@@ -16,6 +16,11 @@
         <img src="https://img.shields.io/badge/CPU-i5_12400F-blue?style=flat-square" alt="Desktop2 CPU" />
         <img src="https://img.shields.io/badge/RAM-D4_32GB-yellow?style=flat-square" alt="Desktop2 RAM" />
         <br /><br />
+        <img src="https://img.shields.io/badge/Server-grey?style=flat-square" alt="Server" />
+        <img src="https://img.shields.io/badge/GPU-Quadro 8000-green?style=flat-square" alt="Server GPU" />
+        <img src="https://img.shields.io/badge/CPU-AMD_EPYC_7K62-blue?style=flat-square" alt="Server CPU" />
+        <img src="https://img.shields.io/badge/RAM-D4_128GB-yellow?style=flat-square" alt="Server RAM" />
+        <br />
         <a href="https://github-stats-extended.vercel.app/api?username=HeavyNotFat&include_all_commits=true&theme=dark_github">
           <img src="https://github-stats-extended.vercel.app/api?username=HeavyNotFat&include_all_commits=true&theme=dark_github" alt="GitHub Stats" />
         </a>
