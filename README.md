@@ -27,7 +27,11 @@
       </div>
     </td>
     <td valign="middle" width="35%" align="center">
+      <h1>Chocola</h1>
+      <br />
       <img src="https://github.com/HeavyNotFat/HeavyNotFat/blob/main/chocola.webp" width="240" alt="Chocola" />
+      <br /><br />
+      <h5>Just a cat who loves coding 🐾</h5>
     </td>
   </tr>
 </table>
