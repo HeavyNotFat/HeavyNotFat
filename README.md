@@ -28,12 +28,15 @@
           <img src="https://github-stats-extended.vercel.app/api/top-langs?username=HeavyNotFat&layout=donut&langs_count=5&theme=dark_github" alt="Top Languages" />
         </a>
         <br /><br />
-        <img src="https://skillicons.dev/icons?i=python,cpp,java,php,html,css,javascript" alt="Skill Icons" />
+        <img src="https://skillicons.dev/icons?i=python,cpp,java,php,html,css,javascript,redis" alt="Skill Icons" />
+        <br />
+        <img src="https://skillicons.dev/icons?i=pycharm,visualstudio,idea,phpstorm,webstorm,webstorm,webstorm,linux" alt="Skill Icons" />
       </div>
     </td>
     <td valign="middle" width="35%" align="center">
       <h1>Chocola</h1>
       <br />
+      <sub>With strong passion for computer and its various fields</sub>
       <img src="https://github.com/HeavyNotFat/HeavyNotFat/blob/main/chocola.webp" width="240" alt="Chocola" />
       <br /><br />
       <h5>Just a cat who loves coding 🐾</h5>
